@@ -16,6 +16,260 @@
           %%%%% ~~~~~~~~~~~~~~~~~~~~ %%%%%
 
 \vskip 0.5cm
+\section{Expressing the number of scattering interactions in terms of the scattering cross sections and the incoming beam luminosity}
+
+          %%%%% ~~~~~~~~~~~~~~~~~~~~ %%%%%
+
+\vskip 0.2cm
+\subsection{Definition of the integrated luminosity of the incoming particle beams}
+
+\vskip 0.2cm
+\noindent
+\textbf{Number density \,$f_{i}(t,\mathbf{x},\mathbf{p})$\, on classical phase space (i.e., space of position $\times$ momentum)}
+\begin{equation*}
+\left(\!
+    \begin{array}{c}
+        \textnormal{expected number of}
+        \\
+        \textnormal{particles in incoming beam $i$}
+        \\
+        \textnormal{at time $t$}
+        \end{array}
+    \!\right)
+\;\; = \;\;
+    \bigintssss_{\Re^{3}}
+    \bigintssss_{\Re^{3}}\;
+        f_{i}(t,\mathbf{x},\mathbf{p})
+        \;\d^{3}\mathbf{x}
+        \;\d^{3}\mathbf{p}
+\end{equation*}
+
+\vskip 0.5cm
+\noindent
+Hence,
+\begin{equation*}
+n_{i}(t,\mathbf{x})
+\;\; := \;\;
+    \bigintssss_{\Re^{3}}\;
+        f_{i}(t,\mathbf{x},\mathbf{p})
+        \;\d^{3}\mathbf{p}
+\;\; = \;\;
+	\left(\!
+	    \begin{array}{c}
+	        \textnormal{expected number of}
+	        \\
+	        \textnormal{particles in incoming beam $i$}
+	        \\
+	        \textnormal{at time $t$,\, at location $\mathbf{x}$}
+	        \end{array}
+	    \!\right)
+\end{equation*}
+
+\vskip 0.5cm
+\noindent
+\textbf{M{\o}ller relative velocity:}
+\begin{equation*}
+v_{\textnormal{M}}(\mathbf{p}_{1},\mathbf{p}_{2})
+\;\; := \;\;
+    \sqrt{
+        {\color{white}.}
+        \vert\,\mathbf{v}_{1} - \mathbf{v}_{2}\,\vert^{2}
+        \, - \,
+        \dfrac{
+            \vert\,\mathbf{v}_{1} \times \mathbf{v}_{2}\,\vert^{2}
+            }{
+            c^{2}
+            }
+        {\color{white}.}
+        }
+\end{equation*}
+
+\vskip 0.5cm
+\noindent
+\textbf{Instantaneous luminosity of the incoming particle beams}
+\begin{equation*}
+\mathcal{L}(t)
+\;\; := \;\;
+    \bigintssss_{\Re^{3}}
+    \bigintssss_{\Re^{3}}
+    \bigintssss_{\Re^{3}}\;
+        f_{1}(t,\mathbf{x},\mathbf{p}_{1})\,
+        f_{2}(t,\mathbf{x},\mathbf{p}_{2})\,
+        v_{\textnormal{M}}(\mathbf{p}_{1},\mathbf{p}_{2})
+        \;\d^{3}\mathbf{p}_{1}
+        \,\d^{3}\mathbf{p}_{2}
+        \,\d^{3}\mathbf{x}
+\end{equation*}
+
+\vskip 0.5cm
+\noindent
+\textbf{Integrated luminosity of the incoming particle beams}
+\begin{equation*}
+\mathcal{L}_{\textnormal{int}}
+\;\; := \;\;
+    \bigintssss_{\Re}\;
+        \mathcal{L}(t)
+        \;\d t
+\;\; = \;\;
+    \bigintssss_{\Re}\;
+    \bigintssss_{\Re^{3}}
+    \bigintssss_{\Re^{3}}
+    \bigintssss_{\Re^{3}}\;
+        f_{1}(t,\mathbf{x},\mathbf{p}_{1})\,
+        f_{2}(t,\mathbf{x},\mathbf{p}_{2})\,
+        v_{\textnormal{M}}(\mathbf{p}_{1},\mathbf{p}_{2})
+        \;\d^{3}\mathbf{p}_{1}
+        \,\d^{3}\mathbf{p}_{2}
+        \,\d^{3}\mathbf{x}
+        \,\d t
+\end{equation*}
+
+          %%%%% ~~~~~~~~~~~~~~~~~~~~ %%%%%
+
+\vskip 0.5cm
+\subsection{Definition of the scattering cross section of a given outcome channel of the intersection}
+
+\begin{equation*}
+\left\langle\,
+    q_1,\ldots,q_n \,\vert\, S \,\vert\, p_1,p_2
+    \,\right\rangle_{\mathrm{conn}}
+\;\; = \;\;
+    \i\,(2\pi)^4
+    \cdot
+    \delta^{(4)}\!
+    \left(\,p_{1}+p_{2}-\sum_{j=1}^{n}q_j\right)
+    \!\cdot
+    \mathcal{M}_{F,i}
+\end{equation*}
+
+\vskip 0.5cm
+\noindent
+Let
+\,$\mathcal{P}_{F}^{(p_{1}+p_{2})}$\,
+denote the set of all kinematically allowed outgoing momentum configurations in the output channel \,$F$:\,
+\begin{equation*}
+\mathcal{P}_{F}^{(p_{1}+p_{2})}
+\;\; := \;\;
+\left\{\;
+    (q_1,\ldots,q_n)
+    \;\left\vert\;
+        \begin{array}{c}
+        q_{j}^2 = \mu_{j}^2,
+        \quad
+        q_{j}^0 > 0,
+        \\ [5pt]
+        \displaystyle\sum_{j=1}^{n} q_{j} = p_{1} + p_{2}
+        \end{array}
+        \right.
+    \!\right\}
+\end{equation*}
+
+\vskip 0.5cm
+\noindent
+\textbf{The Lorentz-invariant phase-space measure on \,$\mathcal{P}_{F}^{(p_{1}+p_{2})}$}
+\begin{equation*}
+\d\Phi_{n}^{(p_{1}+p_{2})}
+\;\; = \;\;
+    (2\pi)^4
+    \cdot
+    \delta^{(4)}\!
+    \left(p_{1} + p_{2} - \sum_{j=1}^{n}q_j\right)
+    \!\cdot
+    \prod_{j=1}^{n}
+    \frac{\d^3\mathbf{q}_{j}}
+    {(2\pi)^3\,2E_{j}}
+\end{equation*}
+
+\begin{equation*}
+\d\Phi_{F}^{(p_{1}+p_{2})}
+\;\; := \;\;
+    \dfrac{1}{S_{F}}\,\d\Phi_{n}^{(p_{1}+p_{2})},
+\quad
+\textnormal{where \,$S_{F} \,:=\, \displaystyle\underset{a}{\prod}\,n_{a}!$}
+\end{equation*}
+
+\vskip 0.2cm
+\noindent
+The \textbf{scattering cross section measure}
+\,$\sigma_{F}$\,
+on
+\,$\mathcal{P}_{F}^{(p_{1}+p_{2})}$\,
+is defined by
+\begin{equation*}
+\sigma_{F}(A)
+\;\; := \;\;
+    \frac{1}{\mathcal F_{\mathrm{in}}}
+    \int_{A}\;
+        \overline{{\color{white}.}\vert\,\mathcal{M}_{F,i}\,\vert^2}
+        \;\d\Phi_{F}^{(p_{1}+p_{2})},
+    \quad
+    \textnormal{for every measurable $A \,\subseteq\,\mathcal{P}_{F}^{(p_{1}+p_{2})}$},
+\end{equation*}
+where
+\begin{equation*}
+\overline{{\color{white}.}\vert\,\mathcal{M}_{F,i}\,\vert^2}
+\;\; := \;\;
+    \dfrac{1}{(2s_1+1)(2s_2+1)}
+    \,\cdot
+    \sum_{\alpha_{1},\alpha_{2}}\;
+    \sum_{\beta_{1},\ldots,\beta_{n}}
+    \left\vert\,
+        \mathcal{M}_{\beta_{1},\ldots,\beta_{n}\,;\,\alpha_{1},\alpha_{2}}
+        \,\right\vert^2
+\end{equation*}
+
+\vskip 0.2cm
+\noindent
+Hence,
+\begin{eqnarray*}
+\sigma_{F}(A)
+& := &
+    \frac{1}{\mathcal F_{\mathrm{in}}}
+    \int_{A}\;
+        \overline{{\color{white}.}\vert\,\mathcal{M}_{F,i}\,\vert^2}
+        \;\d\Phi_{F}^{(p_{1}+p_{2})}
+\;\; = \;\;
+    \frac{1}{\mathcal F_{\mathrm{in}}}
+    \int_{A}\;
+        \overline{{\color{white}.}\vert\,\mathcal{M}_{F,i}\,\vert^2}
+        \;\dfrac{1}{S_{F}}\,\d\Phi_{n}^{(p_{1}+p_{2})}
+\\
+& = &
+    \dfrac{1}{S_{F}}\,
+    \dfrac{1}{\mathcal F_{\mathrm{in}}}
+    \int_{A}\;
+        \overline{{\color{white}.}\vert\,\mathcal{M}_{F,i}\,\vert^2}
+        % \;\d\Phi_{n}^{(p_{1}+p_{2})}
+        \;\,(2\pi)^4
+        \cdot
+        \delta^{(4)}\!
+        \left(p_{1} + p_{2} - \sum_{j=1}^{n}q_j\right)
+        \!\cdot
+        \prod_{j=1}^{n}
+        \dfrac{\d^3\mathbf{q}_{j}}
+        {(2\pi)^3\,2E_{j}}
+\\
+& = &
+    \dfrac{1}{S_{F}}\,
+    \dfrac{1}{\mathcal F_{\mathrm{in}}}
+    \int_{A}\;
+        % \overline{{\color{white}.}\vert\,\mathcal{M}_{F,i}\,\vert^2}
+        % \;\,(2\pi)^4
+        % \cdot
+        % \delta^{(4)}\!
+        % \left(p_{1} + p_{2} - \sum_{j=1}^{n}q_j\right)
+        \left\vert\,\left\langle\,
+            q_1,\ldots,q_n \,\vert\, \overset{{\color{white}.}}{S} \,\vert\, p_1,p_2
+             \,\right\rangle_{\mathrm{conn}}\,\right\vert^{2}
+        \cdot
+        \prod_{j=1}^{n}
+        \dfrac{\d^3\mathbf{q}_{j}}
+        {(2\pi)^3\,2E_{j}}
+\end{eqnarray*}
+
+          %%%%% ~~~~~~~~~~~~~~~~~~~~ %%%%%
+
+\vskip 0.5cm
 \section{Observations meet theory: expected number of events equals integrated luminosity times total cross section}
 
           %%%%% ~~~~~~~~~~~~~~~~~~~~ %%%%%
